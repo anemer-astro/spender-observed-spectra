@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+run_outputs*/
+outputs/
+figures/
+.DS_Store
+*.pt
+*.npy
+*.npz
+
+# Large data (download locally)
+data/
+!data/README.md
+!data/.gitkeep

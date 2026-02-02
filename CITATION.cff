@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+@article{Nemer2025ApJ984106,
+  author  = {Nemer, Ahmad and Katkov, Ivan Yu. and Gelfand, Joseph D. and Cho, Changhyun},
+  title   = {A Closer Look at the Origin of LINER Emission in Later-type Galaxies and Its Connection to Evolved Stars with a Machine Learning Classification Scheme},
+  journal = {The Astrophysical Journal},
+  volume  = {984},
+  number  = {2},
+  pages   = {106},
+  year    = {2025},
+  doi     = {10.3847/1538-4357/adc57e}
+}
